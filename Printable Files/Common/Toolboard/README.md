@@ -1,0 +1,1 @@
+The toolboard may interfere with a Y endstop bumper depending on your setup. A minimal one is included here to avoid collision.

@@ -1,4 +1,7 @@
 # Changelog
+* V0.6.0
+  * Exported printable files are now under folders.
+  * 4010 part cooling option with a dedicated coupling plate and tool covers to facilitate 4010 dimensions.
 * V0.5.0
   * Small aesthetic tweaks, new tool shrouds.
 * V0.4.0

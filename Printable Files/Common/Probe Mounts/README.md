@@ -1,0 +1,1 @@
+For XOL carriage the standard probe mounts work.
